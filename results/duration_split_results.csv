@@ -1,0 +1,27 @@
+Model,Split,Metric,Value
+Duration class,Train,Accuracy,1.0
+Duration class,Test,Accuracy,1.0
+Low duration,Train,MAE,0.004405581740152891
+Low duration,Train,MSE,4.0200110470875186e-05
+Low duration,Train,RMSE,0.0063403557053902885
+Low duration,Train,R2,0.9811572703347612
+Low duration,Train,Explained variance,0.9811572703347612
+Low duration,Test,MAE,0.004681329393255217
+Low duration,Test,MSE,5.0955163312203905e-05
+Low duration,Test,RMSE,0.00713828854223503
+Low duration,Test,R2,0.9772086030893452
+Low duration,Test,Explained variance,0.9772266559344462
+Low duration,Train,Samples,8795.0
+Low duration,Test,Samples,2201.0
+High duration,Train,MAE,0.7496854344311441
+High duration,Train,MSE,3.3653886683705023
+High duration,Train,RMSE,1.834499568920773
+High duration,Train,R2,0.982231875749439
+High duration,Train,Explained variance,0.982231875749439
+High duration,Test,MAE,0.9205269080009054
+High duration,Test,MSE,5.585599435938351
+High duration,Test,RMSE,2.3633872801422857
+High duration,Test,R2,0.9821628755294455
+High duration,Test,Explained variance,0.9822615402413737
+High duration,Train,Samples,1145.0
+High duration,Test,Samples,285.0

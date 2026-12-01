@@ -1,0 +1,86 @@
+Model,Split,Metric,Value
+Logistic regression,Train,Accuracy,0.6525150905432595
+Logistic regression,Train,Balanced accuracy,0.6405917330394414
+Logistic regression,Train,Precision,0.6972285095891257
+Logistic regression,Train,Recall,0.6405917330394414
+Logistic regression,Train,F1,0.6022060903341188
+Logistic regression,Train,MCC,0.6430597764122734
+Logistic regression,Train,Kappa,0.639377644211297
+Logistic regression,Test,Accuracy,0.6267095736122285
+Logistic regression,Test,Balanced accuracy,0.6149630027449575
+Logistic regression,Test,Precision,0.6660449160087393
+Logistic regression,Test,Recall,0.6149630027449575
+Logistic regression,Test,F1,0.5751328651371914
+Logistic regression,Test,MCC,0.6162326954291273
+Logistic regression,Test,Kappa,0.6125920090787833
+Logistic regression,CV,Accuracy mean,0.6221327967806841
+Logistic regression,CV,Accuracy std,0.007176078269668798
+Logistic regression,Grouped test,Accuracy,0.4535541195476575
+Decision tree,Train,Accuracy,1.0
+Decision tree,Train,Balanced accuracy,1.0
+Decision tree,Train,Precision,1.0
+Decision tree,Train,Recall,1.0
+Decision tree,Train,F1,1.0
+Decision tree,Train,MCC,1.0
+Decision tree,Train,Kappa,1.0
+Decision tree,Test,Accuracy,0.9597747385358005
+Decision tree,Test,Balanced accuracy,0.9601756222056973
+Decision tree,Test,Precision,0.9604986145599254
+Decision tree,Test,Recall,0.9601756222056973
+Decision tree,Test,F1,0.9601849797186839
+Decision tree,Test,MCC,0.9582900115423456
+Decision tree,Test,Kappa,0.9582773058753475
+Decision tree,CV,Accuracy mean,0.9530181086519114
+Decision tree,CV,Accuracy std,0.0029347992245100317
+Decision tree,Grouped test,Accuracy,0.874394184168013
+Random forest,Train,Accuracy,1.0
+Random forest,Train,Balanced accuracy,1.0
+Random forest,Train,Precision,1.0
+Random forest,Train,Recall,1.0
+Random forest,Train,F1,1.0
+Random forest,Train,MCC,1.0
+Random forest,Train,Kappa,1.0
+Random forest,Test,Accuracy,0.9694288012872083
+Random forest,Test,Balanced accuracy,0.9698412698412698
+Random forest,Test,Precision,0.9703052215193922
+Random forest,Test,Recall,0.9698412698412698
+Random forest,Test,F1,0.9698708894422235
+Random forest,Test,MCC,0.9683072756021038
+Random forest,Test,Kappa,0.9682906992473455
+Random forest,CV,Accuracy mean,0.9606639839034206
+Random forest,CV,Accuracy std,0.00503721841735212
+Random forest,Grouped test,Accuracy,0.8554119547657512
+Gradient boosting,Train,Accuracy,0.9895372233400402
+Gradient boosting,Train,Balanced accuracy,0.9896642648287385
+Gradient boosting,Train,Precision,0.9900185571998374
+Gradient boosting,Train,Recall,0.9896642648287385
+Gradient boosting,Train,F1,0.9896346826958383
+Gradient boosting,Train,MCC,0.9891639178371103
+Gradient boosting,Train,Kappa,0.9891477288712656
+Gradient boosting,Test,Accuracy,0.9646017699115044
+Gradient boosting,Test,Balanced accuracy,0.9650793650793651
+Gradient boosting,Test,Precision,0.9652834072099813
+Gradient boosting,Test,Recall,0.9650793650793651
+Gradient boosting,Test,F1,0.9649214327882019
+Gradient boosting,Test,MCC,0.9633056286404873
+Gradient boosting,Test,Kappa,0.9632842879751881
+Gradient boosting,CV,Accuracy mean,0.9616700201207243
+Gradient boosting,CV,Accuracy std,0.0031606193304638086
+Gradient boosting,Grouped test,Accuracy,0.901453957996769
+XGBoost,Train,Accuracy,0.9992957746478873
+XGBoost,Train,Balanced accuracy,0.9993055555555556
+XGBoost,Train,Precision,0.9993066486963613
+XGBoost,Train,Recall,0.9993055555555556
+XGBoost,Train,F1,0.9993055538348102
+XGBoost,Train,MCC,0.9992696010641982
+XGBoost,Train,Kappa,0.9992695591034393
+XGBoost,Test,Accuracy,0.9662107803700724
+XGBoost,Test,Balanced accuracy,0.9665935672514622
+XGBoost,Test,Precision,0.9667277198244767
+XGBoost,Test,Recall,0.9665935672514622
+XGBoost,Test,F1,0.9665064304204124
+XGBoost,Test,MCC,0.9649657311135641
+XGBoost,Test,Kappa,0.9649529369352919
+XGBoost,CV,Accuracy mean,0.9615694164989939
+XGBoost,CV,Accuracy std,0.005521296874854008
+XGBoost,Grouped test,Accuracy,0.901453957996769
