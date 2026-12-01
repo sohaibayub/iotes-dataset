@@ -65,11 +65,13 @@ pip install -r requirements.txt
 python train_models.py iotes_encryption_dataset.csv
 ```
 
-The script takes a few minutes and writes four files to `results/`:
+The script takes a few minutes and writes six files to `results/`:
 
 - `classification_results.csv`: train, test, cross-validation, and grouped-split scores of the five classifiers
 - `confusion_pairs.csv`: the misclassified algorithm pairs of the gradient boosting classifier
 - `regression_results.csv`: scores of the six regressors for elapsed time, CPU usage, memory usage, and performance
+- `regression_grouped_results.csv`: scores of the tree-based regressors when whole configurations are withheld from training
+- `regression_device_holdout_results.csv`: scores of gradient boosting and XGBoost when one device is withheld and the device name is not used as a feature
 - `duration_split_results.csv`: scores of the short-run and long-run elapsed time models
 
 The results in the paper were produced with Python 3.13, NumPy 2.5.3, pandas 3.0.5, scikit-learn 1.9.1, and XGBoost 3.4.1.

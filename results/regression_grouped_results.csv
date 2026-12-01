@@ -1,0 +1,81 @@
+Target,Model,Split,Metric,Value
+DURATION (SEC),Decision tree,Grouped test,MAE,0.04952738251211631
+DURATION (SEC),Decision tree,Grouped test,MSE,0.24620615803474624
+DURATION (SEC),Decision tree,Grouped test,RMSE,0.4961916545396005
+DURATION (SEC),Decision tree,Grouped test,R2,0.9877831435215807
+DURATION (SEC),Decision tree,Grouped test,Explained variance,0.9878003445687724
+DURATION (SEC),Random forest,Grouped test,MAE,0.11973881019863625
+DURATION (SEC),Random forest,Grouped test,MSE,0.9489051765884167
+DURATION (SEC),Random forest,Grouped test,RMSE,0.9741176400150121
+DURATION (SEC),Random forest,Grouped test,R2,0.9529149130690151
+DURATION (SEC),Random forest,Grouped test,Explained variance,0.9533025057969796
+DURATION (SEC),Gradient boosting,Grouped test,MAE,0.17090849055582114
+DURATION (SEC),Gradient boosting,Grouped test,MSE,1.3860917429490245
+DURATION (SEC),Gradient boosting,Grouped test,RMSE,1.1773239753564115
+DURATION (SEC),Gradient boosting,Grouped test,R2,0.9312215257948969
+DURATION (SEC),Gradient boosting,Grouped test,Explained variance,0.931613876618286
+DURATION (SEC),XGBoost,Grouped test,MAE,0.20586674001286362
+DURATION (SEC),XGBoost,Grouped test,MSE,3.166069977835732
+DURATION (SEC),XGBoost,Grouped test,RMSE,1.7793453790188491
+DURATION (SEC),XGBoost,Grouped test,R2,0.8428982328118995
+DURATION (SEC),XGBoost,Grouped test,Explained variance,0.8444158182853584
+CPU%,Decision tree,Grouped test,MAE,0.008802357152853454
+CPU%,Decision tree,Grouped test,MSE,0.00044433212508910046
+CPU%,Decision tree,Grouped test,RMSE,0.02107918701205292
+CPU%,Decision tree,Grouped test,R2,0.9945625315575667
+CPU%,Decision tree,Grouped test,Explained variance,0.9945904913801342
+CPU%,Random forest,Grouped test,MAE,0.007679778761810367
+CPU%,Random forest,Grouped test,MSE,0.00026504056024953
+CPU%,Random forest,Grouped test,RMSE,0.016280066346594846
+CPU%,Random forest,Grouped test,R2,0.9967565935458016
+CPU%,Random forest,Grouped test,Explained variance,0.9967637072624884
+CPU%,Gradient boosting,Grouped test,MAE,0.030232573406212618
+CPU%,Gradient boosting,Grouped test,MSE,0.0014641040411282284
+CPU%,Gradient boosting,Grouped test,RMSE,0.038263612494486565
+CPU%,Gradient boosting,Grouped test,R2,0.9820831781666081
+CPU%,Gradient boosting,Grouped test,Explained variance,0.982290307703604
+CPU%,XGBoost,Grouped test,MAE,0.007191471506640473
+CPU%,XGBoost,Grouped test,MSE,0.0001972802130986601
+CPU%,XGBoost,Grouped test,RMSE,0.01404564747879784
+CPU%,XGBoost,Grouped test,R2,0.997585803788494
+CPU%,XGBoost,Grouped test,Explained variance,0.9976111432581435
+MEM USAGE (%),Decision tree,Grouped test,MAE,0.029961975997122726
+MEM USAGE (%),Decision tree,Grouped test,MSE,0.005602713116913826
+MEM USAGE (%),Decision tree,Grouped test,RMSE,0.07485127331524713
+MEM USAGE (%),Decision tree,Grouped test,R2,0.953804467813383
+MEM USAGE (%),Decision tree,Grouped test,Explained variance,0.9538064468851483
+MEM USAGE (%),Random forest,Grouped test,MAE,0.02985132733117898
+MEM USAGE (%),Random forest,Grouped test,MSE,0.005605701699241293
+MEM USAGE (%),Random forest,Grouped test,RMSE,0.07487123412393636
+MEM USAGE (%),Random forest,Grouped test,R2,0.9537798263319757
+MEM USAGE (%),Random forest,Grouped test,Explained variance,0.9537822323449165
+MEM USAGE (%),Gradient boosting,Grouped test,MAE,0.056740718975226825
+MEM USAGE (%),Gradient boosting,Grouped test,MSE,0.010618511264908393
+MEM USAGE (%),Gradient boosting,Grouped test,RMSE,0.10304616084507172
+MEM USAGE (%),Gradient boosting,Grouped test,R2,0.9124481713277101
+MEM USAGE (%),Gradient boosting,Grouped test,Explained variance,0.9124722365669474
+MEM USAGE (%),XGBoost,Grouped test,MAE,0.03485310274093196
+MEM USAGE (%),XGBoost,Grouped test,MSE,0.006032294535582168
+MEM USAGE (%),XGBoost,Grouped test,RMSE,0.07766784750192429
+MEM USAGE (%),XGBoost,Grouped test,R2,0.9502624798802587
+MEM USAGE (%),XGBoost,Grouped test,Explained variance,0.9502813220084046
+PERFORMANCE,Decision tree,Grouped test,MAE,0.006164662025993108
+PERFORMANCE,Decision tree,Grouped test,MSE,0.0018217177170922329
+PERFORMANCE,Decision tree,Grouped test,RMSE,0.04268158522234423
+PERFORMANCE,Decision tree,Grouped test,R2,0.8474237508049514
+PERFORMANCE,Decision tree,Grouped test,Explained variance,0.8486289238790353
+PERFORMANCE,Random forest,Grouped test,MAE,0.006053909883860058
+PERFORMANCE,Random forest,Grouped test,MSE,0.0018339792931524447
+PERFORMANCE,Random forest,Grouped test,RMSE,0.04282498445011328
+PERFORMANCE,Random forest,Grouped test,R2,0.8463967940668498
+PERFORMANCE,Random forest,Grouped test,Explained variance,0.8476638926458467
+PERFORMANCE,Gradient boosting,Grouped test,MAE,0.006385512902505103
+PERFORMANCE,Gradient boosting,Grouped test,MSE,0.0017976668690308805
+PERFORMANCE,Gradient boosting,Grouped test,RMSE,0.04239890174321595
+PERFORMANCE,Gradient boosting,Grouped test,R2,0.8494381069001529
+PERFORMANCE,Gradient boosting,Grouped test,Explained variance,0.8508540220298951
+PERFORMANCE,XGBoost,Grouped test,MAE,0.002802203602189168
+PERFORMANCE,XGBoost,Grouped test,MSE,0.00019799618555337597
+PERFORMANCE,XGBoost,Grouped test,RMSE,0.0140711117383587
+PERFORMANCE,XGBoost,Grouped test,R2,0.9834170162241819
+PERFORMANCE,XGBoost,Grouped test,Explained variance,0.983485478570042
