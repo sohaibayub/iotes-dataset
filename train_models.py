@@ -3,7 +3,7 @@
 Usage: python train_models.py [path to iotes_encryption_dataset.csv]
 
 The script writes its result files (classification, regression, grouped split,
-device hold-out, duration split, and confusion pairs) to the results folder.
+duration split, and confusion pairs) to the results folder.
 """
 import os
 import sys
@@ -150,22 +150,7 @@ for target in RESOURCES:
         for metric, value in reg_metrics(t[g_test], model.predict(Xr.iloc[g_test])).items():
             rows.append({'Target': target, 'Model': name, 'Split': 'Grouped test', 'Metric': metric, 'Value': value})
 pd.DataFrame(rows).to_csv(os.path.join(OUT, 'regression_grouped_results.csv'), index=False)
-
-# device hold-out: train on two devices and test on the third, without the device name as a feature
-Xd = encode(df, ['CPU MODEL NAME', 'CPU ARCHITECTURE', 'TYPE', 'ALGORITHM', 'FUNCTIONALITY', 'CIPHER TYPE'],
-            DEVICE_NUM + PARAM_NUM)
-rows = []
-for device in df['DEVICE'].unique():
-    tr = np.where(df['DEVICE'] != device)[0]
-    te = np.where(df['DEVICE'] == device)[0]
-    for target in RESOURCES:
-        t = targets[target].values
-        for name in ['Gradient boosting', 'XGBoost']:
-            model = regressors()[name].fit(Xd.iloc[tr], t[tr])
-            for metric, value in reg_metrics(t[te], model.predict(Xd.iloc[te])).items():
-                rows.append({'Held-out device': device, 'Target': target, 'Model': name, 'Metric': metric, 'Value': value})
-pd.DataFrame(rows).to_csv(os.path.join(OUT, 'regression_device_holdout_results.csv'), index=False)
-print('grouped and device hold-out done', flush=True)
+print('grouped split done', flush=True)
 
 # ---------------------------------------------------------------- low and high duration models
 THRESHOLD = 0.5
